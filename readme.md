@@ -21,6 +21,16 @@ Convert to a wide-form panel set. Retain:
 * yelp_academic_dataset_user
 
 
+## Homework for June 28 2026
+- Clean up all data, remove unused columns, transform...whatever ..etc
+- To narrow down on what column/feature are useful.. e.g some state/zipcode dont have data, some state/zipcode have little reviews
+- Create ClickHouse or TimeScale DB locally (docker) <-- dont go crazy just boiler plate
+- Create Postgres locally (docker) <-- dont go crazy
+- Read a blog or watch YT video on what is timeseries DB, column oriented DB (columnar), column-family DB, relational DB. What's their diff? why?
+- Create data models <-- think hard here.. diff DB require diff modeling. Why? how?
+- dump all yelp and zillow data into DB, so we get off the ghetto ass csv and json (like real DS)
+- load the data from DB instead of csv json
+
 
 
 ## Curriculum
